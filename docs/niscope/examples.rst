@@ -1,7 +1,7 @@
 Examples
 ========
 
-`You can download all niscope examples for latest version here <https://github.com/ni/nimi-python/releases/download/niscope-1.5.0/niscope_examples.zip>`_
+`You can download all niscope examples for latest version here <https://github.com/ni/nimi-python/releases/download/niscope-1.6.0/niscope_examples.zip>`_
 
 niscope_digital_filtering.py
 ----------------------------
