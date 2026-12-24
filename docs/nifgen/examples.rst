@@ -1,7 +1,7 @@
 Examples
 ========
 
-`You can download all nifgen examples for latest version here <https://github.com/ni/nimi-python/releases/download/nifgen-1.5.0/nifgen_examples.zip>`_
+`You can download all nifgen examples for latest version here <https://github.com/ni/nimi-python/releases/download/nifgen-1.6.0/nifgen_examples.zip>`_
 
 nifgen_arb_waveform.py
 ----------------------
@@ -11,6 +11,24 @@ nifgen_arb_waveform.py
    :linenos:
    :encoding: utf8
    :caption: `(nifgen_arb_waveform.py) <https://github.com/ni/nimi-python/blob/master/src/nifgen/examples/nifgen_arb_waveform.py>`_
+
+nifgen_basic_arb_sequence.py
+----------------------------
+
+.. literalinclude:: ../../src/nifgen/examples/nifgen_basic_arb_sequence.py
+   :language: python
+   :linenos:
+   :encoding: utf8
+   :caption: `(nifgen_basic_arb_sequence.py) <https://github.com/ni/nimi-python/blob/master/src/nifgen/examples/nifgen_basic_arb_sequence.py>`_
+
+nifgen_create_from_file_i16.py
+------------------------------
+
+.. literalinclude:: ../../src/nifgen/examples/nifgen_create_from_file_i16.py
+   :language: python
+   :linenos:
+   :encoding: utf8
+   :caption: `(nifgen_create_from_file_i16.py) <https://github.com/ni/nimi-python/blob/master/src/nifgen/examples/nifgen_create_from_file_i16.py>`_
 
 nifgen_script.py
 ----------------
@@ -29,6 +47,15 @@ nifgen_standard_function.py
    :linenos:
    :encoding: utf8
    :caption: `(nifgen_standard_function.py) <https://github.com/ni/nimi-python/blob/master/src/nifgen/examples/nifgen_standard_function.py>`_
+
+nifgen_sweep_generator.py
+-------------------------
+
+.. literalinclude:: ../../src/nifgen/examples/nifgen_sweep_generator.py
+   :language: python
+   :linenos:
+   :encoding: utf8
+   :caption: `(nifgen_sweep_generator.py) <https://github.com/ni/nimi-python/blob/master/src/nifgen/examples/nifgen_sweep_generator.py>`_
 
 nifgen_trigger.py
 -----------------
